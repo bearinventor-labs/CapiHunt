@@ -61,15 +61,16 @@ function Start-DevTool {
     while ($true) {
         main_menu
         $decision = Read-Host -Prompt "(Default - 5)"
-        switch (Clean-Prompt -Prompt $decision) {
+        $decision = Clean-Prompt -Prompt $decision
+        switch ($decision) {
             # ----------------------------------
             # Install Developer Tools
             # ----------------------------------
             "1" {
             tools_menu
             $toolDecision = Read-Host -Prompt "(Default - A)"
-            
-            if (Clean-Prompt -Prompt $toolDecision -eq "B") {
+            $toolDecision = Clean-Prompt -Prompt $toolDecision
+            if ($toolDecision -eq "B") {
                 continue
             } else {
                 Write-Host "Checking for Developer Tools..." -ForegroundColor Cyan
