@@ -1,0 +1,41 @@
+{
+    "activeFile": "map_01_testing.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "map_01_testing.tmx": {
+            "scale": 4.797499999999999,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 119.95831162063577,
+                "y": 79.93746743095365
+            }
+        },
+        "map_01_testing.tmx#tileset_01_testing": {
+            "scaleInDock": 11
+        },
+        "tiled_tileset_01_testing.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/Ashro/GitHub/CapiHunt/assets/world",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 8,
+    "map.tileWidth": 8,
+    "openFiles": [
+        "map_01_testing.tmx"
+    ],
+    "project": "map_01_testing.tiled-project",
+    "recentFiles": [
+        "map_01_testing.tmx",
+        "tiled_tileset_01_testing.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 8,
+        "width": 8
+    }
+}
