@@ -6,6 +6,7 @@
 - [mGBA](#mgba)
 - [Rust Setup](#rust-setup)
 - [Git Setup](#git-setup)
+- [Palette Selection](#palette-selection)
 
 
 ### The agb book
@@ -60,3 +61,8 @@ rustup update
 To use "The agb book" developer template, you will need "git" to get the GitHub repository files for the template. 
 
 - [Git Setup](https://github.com/git-guides/install-git)
+
+
+### Palette Selection
+
+- [Palette Selection](https://lospec.com/palette-list)
