@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- v0.1 Basic Gameplay
+- v0.1 Assets: Player, World
 
 ### Changed
 

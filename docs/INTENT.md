@@ -1,12 +1,14 @@
 # INTENT
 
-## Overall Mission
+## [Unreleased]
+
+### Overall Mission
 Create a working GameBoy Advance Game in the coding language, Rust. 
 
-## Goals (Current)
+### Goals
 Create the basic gameplay of moving a simple sprite across the map/screen with basic collisions. 
 
-## Assets
+### Assets
 - Player: player_sprite.aseprite
     specs:
         - 8x16
@@ -25,3 +27,11 @@ Create the basic gameplay of moving a simple sprite across the map/screen with b
         - Tile Layer: Buildings
         - Object Layer: Collision_Buildings
         - Object Layer: Player_Spawn
+
+### Structure
+- main.rs
+    - player.rs: Manages player movement, mechanics, scoring, and animations
+    - game.rs: Manage other game elements
+    - npc.rs: Manages any and all NPCs and enemies 
+    - manage.rs: Manages all other functions NOT gameplay to the game such as:
+        title, saving, credits, options
