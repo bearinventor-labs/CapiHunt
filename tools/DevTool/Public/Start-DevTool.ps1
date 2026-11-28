@@ -1,11 +1,11 @@
 ##### START FILE #####
 
-# Name: Get-Develop.ps1
-# Description: This script helps set up the development environment for the CoffeeCompany game. It provides options to install developer tools, download templates, and run the game in various modes.
+# Name: Start-DevTool
+# Description: This script helps set up the development environment for the CapiHunt game. It provides options to install developer tools, download templates, and run the game in various modes.
 
 ### START SCRIPT ###
 
-function Run-GBA {
+function Start-DevTool {
     [CmdletBinding()]
     param(
         [Parameter(Mandatory = $false)]
@@ -21,7 +21,9 @@ function Run-GBA {
     # Load Functions
     # ----------------------------------
     Get-ChildItem -Path $scriptDir -Filter '*.ps1' -File | ForEach-Object {
-        . $_.FullName
+        $_.FullName -notmatch "Run-GBA" | ForEach-Object {
+            . $_.FullName
+        }
     }
     # ----------------------------------
     # Game Variables
@@ -36,7 +38,7 @@ function Run-GBA {
 
     function main_menu {
         Clear-Host
-        Write-Host "==== Get-Develop ====" -ForegroundColor Cyan
+        Write-Host "==== Start-DevTool ====" -ForegroundColor Cyan
         Write-Host "1. Install Developer Tools" -ForegroundColor Cyan
         Write-Host "2. Download 'The agb book' Developer Template" -ForegroundColor Cyan
         Write-Host "3. Run your game in Debug Mode (if available)" -ForegroundColor Yellow
@@ -59,15 +61,16 @@ function Run-GBA {
     while ($true) {
         main_menu
         $decision = Read-Host -Prompt "(Default - 5)"
-        switch (Clean-Prompt -Prompt $decision) {
+        $decision = Clean-Prompt -Prompt $decision
+        switch ($decision) {
             # ----------------------------------
             # Install Developer Tools
             # ----------------------------------
             "1" {
             tools_menu
             $toolDecision = Read-Host -Prompt "(Default - A)"
-            
-            if (Clean-Prompt -Prompt $toolDecision -eq "B") {
+            $toolDecision = Clean-Prompt -Prompt $toolDecision
+            if ($toolDecision -eq "B") {
                 continue
             } else {
                 Write-Host "Checking for Developer Tools..." -ForegroundColor Cyan
