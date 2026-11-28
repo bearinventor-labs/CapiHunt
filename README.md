@@ -1,4 +1,4 @@
-# Coffee Company
+# CapiHunt
 
 Welcome to the Capi Hunt!
 

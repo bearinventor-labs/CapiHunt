@@ -4,6 +4,9 @@
         "."
     ],
     "fileStates": {
+        "": {
+            "scaleInDock": 11
+        },
         "map_01_testing.tmx": {
             "scale": 4.797499999999999,
             "selectedLayer": 4,
