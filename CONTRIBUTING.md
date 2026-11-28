@@ -14,3 +14,4 @@ All branches created from "main" must adhere to the following convention:
 
 - 'feature/'    : New mechanics, UI, or engine updates.
 - 'docs/'       : Documentation and roadmap edits. 
+- 'fix/'        : Hot fix for broken, missing, or vulnerable asset/mechanic. 
