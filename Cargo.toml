@@ -9,6 +9,9 @@ edition = "2024"
 [dependencies]
 agb = "0.25.0"
 
+[build-dependencies]
+roxmltree = "0.20"
+
 [profile.dev]
 opt-level = 3
 debug = true

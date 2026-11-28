@@ -15,9 +15,32 @@
 // until you declare the extern crate. `agb` provides an allocator so it will all work
 extern crate alloc;
 
+mod assets;
+mod game;
+mod player;
+
 // The main function must take 1 arguments and never returns, and must be marked with
 // the #[agb::entry] macro.
 #[agb::entry]
-fn main(gba: agb::Gba) -> ! {
-    agb::no_game(gba);
+fn main(mut gba: agb::Gba) -> ! {
+    let mut graphics = gba.graphics.get();
+    graphics.set_background_palettes(assets::world::PALETTES);
+    let backgrounds = game::backgrounds();
+    let mut player = player::Player::new(game::SPAWN);
+    let mut sprite = agb::display::object::Object::new(assets::player_sprite());
+    sprite.set_priority(agb::display::Priority::P0);
+    let mut input = agb::input::ButtonController::new();
+
+    loop {
+        input.update();
+        player.update(input.x_tri() as i32, input.y_tri() as i32, game::COLLISIONS);
+        sprite.set_pos((player.x, player.y));
+
+        let mut frame = graphics.frame();
+        for background in &backgrounds {
+            background.show(&mut frame);
+        }
+        sprite.show(&mut frame);
+        frame.commit();
+    }
 }

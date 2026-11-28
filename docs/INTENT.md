@@ -8,6 +8,15 @@ Create a working GameBoy Advance Game in the coding language, Rust.
 ### Goals
 Create the basic gameplay of moving a simple sprite across the map/screen with basic collisions. 
 
+- [x] Load `map_01_testing.tmx` and the supplied world tileset in 4bpp.
+- [x] Render Background, Ground, and Buildings in layer order.
+- [x] Spawn the supplied 8x16 `player_sprite` at the Tiled Player point.
+- [x] Move with the D-pad in four directions, one pixel per frame.
+- [x] Block movement into Collision_Buildings rectangles and past screen edges.
+
+This prototype has no title screen, NPCs, scoring, animations, or saving.
+Only building objects are solid; water tiles do not add collision.
+
 ### Assets
 - Player: player_sprite.aseprite
     specs:
